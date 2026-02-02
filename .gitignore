@@ -1,0 +1,15 @@
+# Ignore python cache files
+__pycache__
+.py[cod]
+$py.class
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints
+
+# Ignore virtual environment folders (if you have them)
+venv
+env
+
+# Ignore large video files (optional, if you don't want to upload raw footage)
+.mp4
+.avi
